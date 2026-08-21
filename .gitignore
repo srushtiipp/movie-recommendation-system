@@ -1,2 +1,3 @@
 venv/
 artifacts/similarities.pkl
+.streamlit/secrets.toml
